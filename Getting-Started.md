@@ -19,12 +19,10 @@ When you're ready to create your own toolkit:
 1. Rename the development edition and the configuration module
    (`Simple Toolkit_conf.bas`) of the Simple Toolkit.  For example:
 
-   ![screenshot][]
+   [[img/Your-Toolkit-files.png]]
 
 2. Change the file properties of the development edition.
 3. Modify the menu definition in the `menu_defn_in_code.bas` module to reflect
    the tools in your toolkit and how they're organized.
 4. Modify the `tools.bas` module to include the VBA subroutines that implement
    your tools.
-
-[screenshot]: img/your-toolkit-files.png
