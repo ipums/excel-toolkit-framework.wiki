@@ -21,7 +21,7 @@ When you're ready to create your own toolkit:
 
    [[img/Your-Toolkit-files.png]]
 
-2. Change the file properties of the development edition.
+2. [[Change the file properties|Changing-File-Properties]] of the development edition.
 3. Modify the menu definition in the `menu_defn_in_code.bas` module to reflect
    the tools in your toolkit and how they're organized.
 4. Modify the `tools.bas` module to include the VBA subroutines that implement
