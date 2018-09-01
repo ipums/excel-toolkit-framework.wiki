@@ -10,7 +10,7 @@ Modifications to the core components of your Excel toolkit are done in 3 phases:
 Rename the toolkit's development edition, replacing the `DEV` in its filename
 with `NO-LOAD`.
 
-  [[img/file-props/01_rename-as-NO-LOAD.png]]
+  [[img/core-mods/1A_rename-as-NO-LOAD.png]]
 
 The `NO-LOAD` marker will instruct the toolkit's bootstrap module to not load
 any other modules when this edition is opened with macros enabled.
@@ -21,12 +21,12 @@ module.
 
 Open this edition, and enable macros when prompted by Excel. 
 
-  [[img/file-props/02_open-NO-LOAD.png]]
+  [[img/core-mods/1B_open-NO-LOAD.png]]
 
 Open the Visual Basic Editor (VBE).
 Your toolkit will be shown in the VBE.
 
-  [[img/file-props/03_open-VBE.png]]
+  [[img/core-mods/1C_open-VBE.png]]
 
 You are now ready to make the specific core changes as needed.
 
@@ -51,6 +51,6 @@ Exit the VB editor, and then exit Excel.
 
 Change the `NO-LOAD` marker in the toolkit's file name back to `DEV`.
 
-  [[img/file-props/19_rename-as-DEV.png]]
+  [[img/core-mods/3A_rename-as-DEV.png]]
 
 And finally, commit the changed files to version control.
