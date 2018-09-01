@@ -84,13 +84,11 @@ So save the toolkit from the VB Editor.
 
   [[img/file-props/17_save-in-VBE.png]]
 
-Exit the VB editor, and then exit Excel.
-The updated properties should now appear in the pop-up info box for the
+After exiting the VB editor and Excel,
+the updated properties should now appear in the pop-up info box for the
 toolkit file in Windows Explorer.
 
   [[img/file-props/18_new-props.png]]
 
-And finally, change the `NO-LOAD` marker in the toolkit's file name back to
-`DEV`.
-
-  [[img/file-props/19_rename-as-DEV.png]]
+And finally, [[restore the file name|Making Core Changes#save-the-changes]]
+of the toolkit's development edition.
