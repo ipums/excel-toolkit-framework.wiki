@@ -6,26 +6,8 @@ They are based on [instructions][] published by Chip Pearson.
 
 ## Make the Add-In Visible
 
-Rename the toolkit's development edition, replacing the `DEV` in its filename
-with `NO-LOAD`.
-
-  [[img/file-props/01_rename-as-NO-LOAD.png]]
-
-The `NO-LOAD` marker will instruct the toolkit's bootstrap module to not load
-any other modules when this edition is opened with macros enabled.
-Macros have to be enabled in order for these instructions to work.
-But because the toolkit must be saved after its file properties are changed,
-we still need the toolkit's development edition to only contain the bootstrap
-module.
-
-Open this edition, and enable macros when prompted by Excel. 
-
-  [[img/file-props/02_open-NO-LOAD.png]]
-
-Open the Visual Basic Editor (VBE).
-Your toolkit will be shown in the VBE.
-
-  [[img/file-props/03_open-VBE.png]]
+First, [[prepare the toolkit|Making Core Changes#prepare-for-the-changes]]
+for modification.
 
 Open the VBE's Intermediate Window, and enter the statement shown below to
 print the toolkit's Name and IsAddIn properties.
