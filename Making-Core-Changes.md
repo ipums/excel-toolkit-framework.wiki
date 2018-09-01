@@ -1,8 +1,8 @@
 Modifications to the core components of your Excel toolkit are done in 3 phases:
 
-1.  Prepare for the Changes
-2.  Make the Specific Changes
-3.  Save the Changes
+1.  [[Prepare for the Changes  |Making Core Changes#prepare-for-the-changes]]
+2.  [[Make the Specific Changes|Making Core Changes#make-the-specific-changes]]
+3.  [[Save the Changes         |Making Core Changes#save-the-changes]]
 
 
 ## Prepare for the Changes
