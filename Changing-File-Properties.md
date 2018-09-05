@@ -9,7 +9,7 @@ They are based on [instructions][] published by Chip Pearson.
 First, [[prepare the toolkit|Making Core Changes#prepare-for-the-changes]]
 for modification.
 
-Open the VBE's Intermediate Window, and enter the statement shown below to
+Open the VBE's Immediate Window, and enter the statement shown below to
 print the toolkit's Name and IsAddIn properties.
 
   [[img/file-props/04_name-and-IsAddIn.png]]
@@ -70,7 +70,7 @@ the necessary values.
 
 ## Save the Changes
 
-Back in the VBE's Intermediate Window, set the toolkit's IsAddIn property to
+Back in the VBE's Immediate Window, set the toolkit's IsAddIn property to
 its original value (`True`).
 
   [[img/file-props/15_IsAddIn-True.png]]
