@@ -37,7 +37,7 @@ The instructions for this phase depends upon what core components you need to
 modify:
 
 *  [[Changing File Properties]]
-*  Updating Core Modules
+*  [[Updating Core Modules|Updating Your Toolkit#updating-core-modules]]
 
 
 ## Save the Changes
